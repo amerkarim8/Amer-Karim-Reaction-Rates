@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-reaction-rates",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reaction rates: the average rate from readings, the order from experiments, the rate constant and first-order half-life, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
